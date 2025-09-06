@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:50px;">
+
+  <h1 style="color:green;">Simple Calculator</h1>
+
+  <button onclick="add()">Add 5 + 3</button>
+  <button onclick="subtract()">Subtract 10 - 4</button>
+  <button onclick="multiply()">Multiply 6 x 7</button>
+  <button onclick="divide()">Divide 20 / 5</button>
+
+  <h2 id="result">Click a button to see the answer</h2>
+
+  <script>
+    function add() {
+      document.getElementById("result").innerHTML = "Result: " + (5 + 3);
+    }
+
+    function subtract() {
+      document.getElementById("result").innerHTML = "Result: " + (10 - 4);
+    }
+
+    function multiply() {
+      document.getElementById("result").innerHTML = "Result: " + (6 * 7);
+    }
+
+    function divide() {
+      document.getElementById("result").innerHTML = "Result: " + (20 / 5);
+    }
+  </script>
+
+</body>
+</html>
